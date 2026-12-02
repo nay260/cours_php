@@ -21,15 +21,9 @@
     <?php if (isset($_POST["first_name"])): ?>
     <section>
         <h2>Affichage des données</h2>
-        <p>Prénom :  <?= htmlspecialchars($_POST["first_name"]) ?></p>
+        <p>bonjour  <?=htmlspecialchars($_POST["first_name"]) ?> <?= htmlspecialchars($_POST["last_name"]) ?></p>
     </section>
     <?php endif; ?>
 
-    <?php if (isset($_POST["last_name"])): ?>
-    <section>
-        <h2>Affichage des données</h2>
-        <p>Prénom :  <?= htmlspecialchars($_POST["last_name"]) ?></p>
-    </section>
-    <?php endif; ?>
 </body>
 </html>
